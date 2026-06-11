@@ -1,0 +1,34 @@
+WEBSOCKET ws://localhost:8080/ws
+Content-Type: application/json
+
+{
+    "message": "Send when the WebSocket connection is opened"
+}
+=== wait-for-server
+{
+    "message": "Wait for the server message and send the current message as response"
+}
+===
+{
+    "message": "Send after previous message without waiting for the server message"
+}
+
+
+###
+POST http://localhost:8080/bids
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3ODEwOTI2ODUsInVzZXJfaWQiOjMsInVzZXJuYW1lIjoiYWRtaW4ifQ.Ht57yynUAxqRxg6XNUlPhAp4eaXxDs2J6SeeZCBZHn0
+
+{
+  "lot_id": 1,
+  "amount": 404
+}
+###
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin"
+}
+###
